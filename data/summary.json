@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-24T03:55",
- "permit_count": 8402,
+ "generated_at": "2026-12-08T06:03",
+ "permit_count": 8685,
  "issue_date_range": [
   "2025-01-02",
-  "2026-10-30"
+  "2026-11-30"
  ],
  "by_month_scope": {
   "2025-01": {
@@ -267,19 +267,31 @@
    "Addition": 4,
    "Demolition": 9,
    "Non-Res Emergency Demo/Repair/Reconstruction": 1
+  },
+  "2026-11": {
+   "Photovoltaic": 108,
+   "Electrical Only": 35,
+   "Demolition": 4,
+   "New": 34,
+   "Addition": 9,
+   "Alteration": 55,
+   "Solar Water Heater": 10,
+   "Plumbing Only": 24,
+   "Swimming Pool/Hot Tub/Jacuzzi": 2,
+   "Emergency Demo/Repair/Reconstruction": 2
   }
  },
  "by_district": {
-  "Puna": 2541,
-  "North Kona": 2052,
-  "South Hilo": 1338,
-  "South Kohala": 1110,
-  "South Kona": 384,
-  "Kau": 365,
-  "North Kohala": 360,
-  "Hamakua": 167,
-  "North Hilo": 83,
+  "Puna": 2600,
+  "North Kona": 2145,
+  "South Hilo": 1382,
+  "South Kohala": 1131,
+  "South Kona": 400,
+  "Kau": 398,
+  "North Kohala": 368,
+  "Hamakua": 172,
+  "North Hilo": 87,
   "Unknown": 2
  },
- "latest_metrics_month": "2026-10"
+ "latest_metrics_month": "2026-11"
 }

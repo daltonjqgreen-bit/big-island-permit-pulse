@@ -1114,3 +1114,51 @@ report_month,metric,category,permit_type,is_category_total,last_3mo,last_6mo,las
 2026-10,count,PV - NonResidential/Commercial,,True,14,36,53,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160275&dbid=1&repo=PublicDocuments
 2026-10,count,PV - NonResidential/Commercial,Non-Residential PV Permit,False,14,36,53,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160275&dbid=1&repo=PublicDocuments
 2026-10,count,TOTAL,,True,1019,2059,4160,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160275&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential (Legacy),False,10,8,6,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential Addition,False,32,27,29,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential Alteration,False,27,22,32,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential Demolition Permit,False,37,29,33,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential Emergency Demo/Repair/Reconstruction,False,21,21,21,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential New Construction,False,18,18,24,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential Solar Water Heater Permit,False,11,9,11,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential Swimming Pool/Hot Tub/Jacuzzi,False,30,35,31,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Non-Res Emergency Demo/Repair/Reconstruction,False,22,22,32,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,NonResidential (Legacy),False,,,0,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Non-Residential Addition,False,20,23,22,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Non-Residential Alteration,False,23,25,23,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Non-Residential Demolition Permit,False,,22,33,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Non-Residential New Construction,False,21,24,29,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Non-Residential Swimming Pool/Hot Tub/Jacuzzi,False,,,1,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Non-Residential Electrical Only Permit,False,13,9,10,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential Electrical Only Permit,False,8,7,8,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Non-Residential Plumbing Only Permit,False,,18,19,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential Plumbing Only Permit,False,18,25,47,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Residential PV Permit,False,9,8,9,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,avg_days,,Non-Residential PV Permit,False,12,13,16,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Residential,,True,282,636,1387,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Residential,Residential (Legacy),False,0,0,1,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Residential,Residential Addition,False,19,47,96,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Residential,Residential Alteration,False,16,37,62,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Residential,Residential Demolition Permit,False,9,22,63,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Residential,Residential Emergency Demo/Repair/Reconstruction,False,9,10,11,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Residential,Residential New Construction,False,191,441,958,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Residential,Residential Solar Water Heater Permit,False,28,60,156,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Residential,Residential Swimming Pool/Hot Tub/Jacuzzi,False,10,19,40,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,NonResidential/Commercial,,True,118,189,449,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,NonResidential/Commercial,Non-Res Emergency Demo/Repair/Reconstruction,False,2,2,2,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,NonResidential/Commercial,Non-Residential Addition,False,4,8,15,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,NonResidential/Commercial,Non-Residential Alteration,False,96,137,317,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,NonResidential/Commercial,Non-Residential Demolition Permit,False,7,10,14,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,NonResidential/Commercial,Non-Residential New Construction,False,8,27,95,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,NonResidential/Commercial,Non-Residential Swimming Pool/Hot Tub/Jacuzzi,False,1,5,6,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Electric Only,,True,160,311,633,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Electric Only,Non-Residential Electrical Only Permit,False,16,55,115,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Electric Only,Residential Electrical Only Permit,False,144,256,518,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Plumbing Only,,True,38,101,135,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Plumbing Only,Non-Residential Plumbing Only Permit,False,5,15,17,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,Plumbing Only,Residential Plumbing Only Permit,False,33,86,118,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,PV - Residential,,True,383,733,1414,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,PV - Residential,Residential PV Permit,False,383,733,1414,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,PV - NonResidential/Commercial,,True,13,34,52,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,PV - NonResidential/Commercial,Non-Residential PV Permit,False,13,34,52,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
+2026-11,count,TOTAL,,True,994,2004,4070,https://records.hawaiicounty.gov/WebLink/ElectronicFile.aspx?docid=160707&dbid=1&repo=PublicDocuments
